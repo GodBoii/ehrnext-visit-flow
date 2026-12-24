@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/CONTRIBUTING.md
+!/pyproject.toml
+!/ehrnext_flow/
+!/ehrnext_flow/*.py
+!/tests/
+!/tests/test_*.py
+!/docs/
+!/docs/fa.md
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/feedback.md
